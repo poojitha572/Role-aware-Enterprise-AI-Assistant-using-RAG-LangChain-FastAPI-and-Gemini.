@@ -1,0 +1,31 @@
+# Secrets and local configuration
+.env
+data/
+settings.json
+*.key
+*.pem
+
+# Node / Python environments and caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local databases and runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+chroma/
+vectors/
+*.log
+.DS_Store
+Thumbs.db
+.env.*
+!.env.example
+
+*.secret
+*.pem
+*.key

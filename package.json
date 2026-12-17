@@ -1,0 +1,15 @@
+{
+  "name": "company-ai-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-tenant company knowledge assistant with server-side RBAC",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "setup:win": "powershell -ExecutionPolicy Bypass -File .\\\\setup.ps1",
+    "test": "node --check server.js && python -m py_compile assistant.py vectors.py"
+  }
+}

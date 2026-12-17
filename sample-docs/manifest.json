@@ -1,0 +1,54 @@
+{
+ "Employee Handbook": [
+  "HR",
+  "COMPANY"
+ ],
+ "Remote Work and Equipment Policy": [
+  "HR",
+  "COMPANY"
+ ],
+ "Onboarding Checklist": [
+  "HR",
+  "COMPANY"
+ ],
+ "Performance Review and Promotion Guide": [
+  "HR",
+  "COMPANY"
+ ],
+ "Travel and Expense Policy": [
+  "Finance",
+  "COMPANY"
+ ],
+ "Vendor Procurement Policy": [
+  "Finance",
+  "COMPANY"
+ ],
+ "Security Incident Response Standard": [
+  "Security",
+  "COMPANY"
+ ],
+ "Information Security Policy": [
+  "Security",
+  "COMPANY"
+ ],
+ "Data Retention Policy": [
+  "Security",
+  "COMPANY"
+ ],
+ "Engineering Cloud Infrastructure and Migration Playbook": [
+  "Engineering",
+  "DEPARTMENT"
+ ],
+ "Engineering On-Call and Release Process": [
+  "Engineering",
+  "DEPARTMENT"
+ ],
+ "Executive Compensation Bands": [
+  "Finance",
+  "EXECUTIVE"
+ ],
+ "Q4 Budget and Headcount Plan": [
+  "Finance",
+  "EXECUTIVE"
+ ]
+}
